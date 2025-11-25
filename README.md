@@ -7,7 +7,7 @@ You are an orange cat trying to catch a red mouse in a dark maze with gray walls
 The mouse moves right after you do and will avoid turning around unless he is forced to.
 
 ### How to play yourself
-Run this (assuming you have Java instead and your path set), click Start, and use your arrow keys to move.
+Run this (assuming you have Java installed and your path set), click Start, and use your arrow keys to move.
 ```bash
 javac *.java
 cd ..
